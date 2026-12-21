@@ -10,7 +10,7 @@ pytest==9.2.0
 gitchangelog==3.0.4
 setuptools==84.2.1
 six==1.17.0
-tqdm==4.70.1
+tqdm==4.70.2
 twine==7.0.0
 urllib3==2.8.1
 webencodings==0.6.1
